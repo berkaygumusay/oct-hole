@@ -1,0 +1,7 @@
+tensorflow==2.16.2
+numpy>=1.26,<2
+Pillow>=10,<13
+matplotlib>=3.8,<4
+jupyterlab>=4,<5
+opencv-python-headless>=4.9,<4.12
+scikit-image>=0.22,<0.26
